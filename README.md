@@ -1,6 +1,8 @@
 # Network Traffic Analyzer
-
 A Python-based network traffic analyzer built using Scapy on Ubuntu Linux.
+
+## Topics
+`cybersecurity` `networking` `blue-team` `SOC` `packet-capture` `python` `scapy` `linux`
 
 ## What it does
 - Captures live network packets in real time
