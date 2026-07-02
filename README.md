@@ -30,5 +30,14 @@ sudo python3 analyzer.py
 - How SOC analysts detect anomalies through packet volume thresholds
 - How to log security events to structured CSV reports
 
+## Installation
+```bash
+pip3 install scapy pandas
+```
+Run with sudo (required for packet capture):
+```bash
+sudo python3 analyzer.py
+```
+
 ## Author
 Nikita | B.Sc Computer Science, University of Delhi
